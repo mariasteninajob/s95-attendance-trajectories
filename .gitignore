@@ -1,5 +1,17 @@
+# данные S95 и всё производное от них не наши, чтобы их распространять
 data/
+
+# материалы и отчёты
 *.pdf
+Claude outputs/
+
+# служебное
 .DS_Store
 .ipynb_checkpoints/
+.virtual_documents/
+anaconda_projects/
 __pycache__/
+
+# рабочие заметки, не для репозитория
+Hypothesis.md
+RESEARCH_LOG.md
